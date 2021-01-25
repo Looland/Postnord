@@ -1,0 +1,145 @@
+{
+  "TrackingInformationResponse": {
+    "shipments": [
+      {
+        "shipmentId": "93419849980SE",
+        "service": {
+          "code": "19",
+          "name": "PostNord MyPack Collect"
+        },
+        "status": "EN_ROUTE",
+        "statusText": {
+          "header": "The shipment is under transportation",
+          "body": "The shipment item has been loaded",
+          "estimatedTimeOfArrival": "The estimated delivery date is 7/7/2020"
+        },
+        "splitStatuses": [],
+        "assessedNumberOfItems": 1,
+        "shipmentReferences": [
+          {
+            "value": "1040980102902777",
+            "type": "CU",
+            "name": "Sender's reference"
+          }
+        ],
+        "additionalServices": [
+          {
+            "code": "68",
+            "groupCode": "SE",
+            "name": "Notification by SMS"
+          },
+          {
+            "code": "77",
+            "groupCode": "SE",
+            "name": "Optional Service Point"
+          }
+        ],
+        "customerNumbers": [
+          "0410078570",
+          "41007857"
+        ],
+        "estimatedTimeOfArrival": "2020-07-07T21:00:00",
+        "consignor": {
+          "name": "Zalando",
+          "address": {
+            "countryCode": "NOR",
+            "country": "Norway",
+            "postCode": "0668"
+          }
+        },
+        "consignee": {
+          "address": {
+            "city": "Mandal",
+            "countryCode": "NOR",
+            "country": "Norway",
+            "postCode": "4515"
+          }
+        },
+        "items": [
+          {
+            "itemId": "93419849980SE",
+            "estimatedTimeOfArrival": "2020-07-07T21:00:00",
+            "dropOffDate": "2020-07-03T21:22:00",
+            "typeOfItemActual": "UNDEF",
+            "typeOfItemActualName": "-",
+            "status": "EN_ROUTE",
+            "statusText": {
+              "header": "The shipment item is under transportation",
+              "body": "The shipment item has been loaded",
+              "estimatedTimeOfArrival": "The estimated delivery date is 7/7/2020"
+            },
+            "events": [
+              {
+                "eventTime": "2020-07-02T11:31:00",
+                "eventCode": "68",
+                "status": "INFORMED",
+                "eventDescription": "The electronic shipping instructions have been received",
+                "location": {
+                  "displayName": "PostNord",
+                  "name": "PostNord"
+                }
+              },
+              {
+                "eventTime": "2020-07-03T21:22:00",
+                "eventCode": "31",
+                "status": "EN_ROUTE",
+                "eventDescription": "The shipment item is under transportation",
+                "location": {
+                  "locationId": "001",
+                  "displayName": "OSLO",
+                  "name": "OSLO",
+                  "countryCode": "NOR",
+                  "country": "Norway",
+                  "postcode": "0668",
+                  "city": "Oslo",
+                  "locationType": "DEPOT"
+                }
+              },
+              {
+                "eventTime": "2020-07-03T21:28:00",
+                "eventCode": "48",
+                "status": "EN_ROUTE",
+                "eventDescription": "The shipment item has been loaded",
+                "location": {
+                  "locationId": "001",
+                  "displayName": "OSLO",
+                  "name": "OSLO",
+                  "countryCode": "NOR",
+                  "country": "Norway",
+                  "postcode": "0668",
+                  "city": "Oslo",
+                  "locationType": "DEPOT"
+                }
+              },
+              {
+                "eventTime": "2020-07-04T07:12:00",
+                "eventCode": "48",
+                "status": "EN_ROUTE",
+                "eventDescription": "The shipment item has been loaded",
+                "location": {
+                  "locationId": "001",
+                  "displayName": "OSLO",
+                  "name": "OSLO",
+                  "countryCode": "NOR",
+                  "country": "Norway",
+                  "postcode": "0668",
+                  "city": "Oslo",
+                  "locationType": "DEPOT"
+                }
+              }
+            ],
+            "references": [
+              {
+                "value": "1040980102902777",
+                "type": "CU",
+                "name": "Sender's reference"
+              }
+            ],
+            "itemRefIds": [],
+            "freeTexts": []
+          }
+        ]
+      }
+    ]
+  }
+}
