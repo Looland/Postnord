@@ -1,2 +1,2 @@
 # Postnord
-Discord bot
+A shitpost in bot format
